@@ -2,7 +2,7 @@
 
 戦国時代、滝の裏にある洞窟の隠れ家を歩ける3D作品です。ブラウザだけで動きます。
 
-**▶ 作品を開く： https://あなたのユーザー名.github.io/suiren-hideout/**
+**▶ 作品を開く： https://vio-cre8er.github.io/suiren-hideout/**
 
 ![滝裏からの眺め。滝の切れ間に満月と谷、手前に膳と焚き火](docs/takiura.jpg)
 
